@@ -1,0 +1,12 @@
+Flask>=3.0
+gunicorn>=22.0
+pandas>=2.1
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+python-docx>=1.1
+openpyxl>=3.1
+requests>=2.31
+waitress>=3.0
+# optional: SPSS .sav files -> pip install pyreadstat
+# optional: tests -> pip install pytest scikit-learn
